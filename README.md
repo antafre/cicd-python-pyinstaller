@@ -11,4 +11,8 @@ Python CLI CI/CD with PyInstaller binaries in GitHub Releases (задание и
 - [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
 
 ## Реальные запуски Actions
-- Actions: https://github.com/antafre/cicd-python-pyinstaller/actions
+- Успешный run (тег v1.0.0): https://github.com/antafre/cicd-python-pyinstaller/actions/runs/50594323690
+- Все runs: https://github.com/antafre/cicd-python-pyinstaller/actions
+
+## Release
+- v1.0.0: https://github.com/antafre/cicd-python-pyinstaller/releases/tag/v1.0.0
