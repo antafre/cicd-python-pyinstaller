@@ -48,7 +48,7 @@ jobs:
         include:
           - os: ubuntu-latest
             artifact: hello-python-linux-x64
-          - os: macos-14
+          - os: macos-latest
             artifact: hello-python-macos-arm64
           - os: windows-latest
             artifact: hello-python-windows-x64.exe
